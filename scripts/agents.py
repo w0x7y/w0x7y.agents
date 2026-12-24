@@ -34,6 +34,10 @@ def links():
     skills = [p.parent for base in (ROOT / "skills", WRITING) for p in sorted(base.glob("*/SKILL.md"))]
     for folder in SKILL_DIRS:
         out.update({folder / s.name: s for s in skills})
+    # Claude gets its own copies of these from claude.ai.
+    for skill in sorted((ROOT / "office-skills").iterdir()):
+        for folder in SKILL_DIRS[1:]:
+            out[folder / skill.name] = skill
     # Codex installs review-agent itself, so only the other two need a link to it.
     for folder in (CLAUDE / "skills", GEMINI / "config" / "skills"):
         out[folder / "review-agent"] = CODEX / "skills" / ".system" / "review-agent"

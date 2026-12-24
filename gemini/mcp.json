@@ -1,4 +1,5 @@
 {
   "elevenlabs": { "command": "python3", "args": ["${HOME}/.gemini/config/elevenlabs_mcp_wrapper.py"], "env": { "ELEVENLABS_API_KEY": "${ELEVENLABS_API_KEY}" } },
-  "cloudflare": { "url": "https://mcp.cloudflare.com/mcp" }
+  "cloudflare": { "url": "https://mcp.cloudflare.com/mcp" },
+  "github": {"command": "sh", "args": ["-c", "AUTH=\"Bearer $(gh auth token)\" exec npx -y mcp-remote https://api.githubcopilot.com/mcp/ --header 'Authorization:${AUTH}'"]}
 }

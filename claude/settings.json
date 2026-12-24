@@ -11,9 +11,6 @@
   "permissions": {
     "allow": [
       "Bash(node dist/cli.js:*)"
-    ],
-    "ask": [
-      "Bash(*submit-expo-feedback*)"
     ]
   },
   "model": "claude-opus-5-5",

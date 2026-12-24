@@ -26,6 +26,7 @@ if a real file is in the way of a link, the script moves it to `~/.local/state/a
 
 ~ [AGENTS.md](AGENTS.md), the shared instructions, linked as `CLAUDE.md`, `AGENTS.md` and `GEMINI.md`\
 ~ [skills](skills/), one folder per skill, linked into all three tools\
+~ [office-skills](office-skills/), PDF, Word, PowerPoint and Excel skills for codex and gemini. claude gets its own from claude.ai\
 ~ [claude](claude/), settings, MCP servers and the GitHub sign-in helper\
 ~ [codex](codex/), starting config and approved commands\
 ~ [gemini](gemini/), MCP servers and the plugin that holds the Gemini copy of Ponytail\

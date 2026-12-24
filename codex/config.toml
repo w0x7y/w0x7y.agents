@@ -9,9 +9,6 @@ url = "https://mcp.supabase.com/mcp?project_ref=zurpazevlvtylnzvagoo&features=do
 [mcp_servers.supabase-kinevault]
 url = "https://mcp.supabase.com/mcp?project_ref=kkywpvkckxniriatelta&features=docs%2Caccount%2Cdatabase%2Cdebugging%2Cdevelopment%2Cfunctions%2Cbranching"
 
-[mcp_servers.expo]
-url = "https://mcp.expo.dev/mcp"
-
 [mcp_servers.elevenlabs]
 command = "uvx"
 args = ["elevenlabs-mcp"]

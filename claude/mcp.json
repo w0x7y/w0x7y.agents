@@ -1,0 +1,10 @@
+{
+  "supabase": { "type": "http", "url": "https://mcp.supabase.com/mcp?project_ref=zurpazevlvtylnzvagoo&features=docs%2Caccount%2Cdatabase%2Cdebugging%2Cdevelopment%2Cfunctions%2Cbranching" },
+  "supabase-kinevault": { "type": "http", "url": "https://mcp.supabase.com/mcp?project_ref=kkywpvkckxniriatelta&features=docs%2Caccount%2Cdatabase%2Cdebugging%2Cdevelopment%2Cfunctions%2Cbranching" },
+  "expo": { "type": "http", "url": "https://mcp.expo.dev/mcp" },
+  "github": { "type": "http", "url": "https://api.githubcopilot.com/mcp/", "headersHelper": "/usr/bin/python3 ${HOME}/.claude/helpers/github-mcp-headers.py" },
+  "elevenlabs": { "type": "stdio", "command": "uvx", "args": ["elevenlabs-mcp"], "env": { "ELEVENLABS_API_KEY": "${ELEVENLABS_API_KEY}" } },
+  "patternbook": { "type": "stdio", "command": "npx", "args": ["-y", "patternbook-mcp"] },
+  "blender": { "type": "stdio", "command": "uvx", "args": ["blender-mcp"] },
+  "godot": { "type": "stdio", "command": "npx", "args": ["-y", "@coding-solo/godot-mcp"], "env": { "GODOT_PATH": "/usr/bin/godot" } }
+}

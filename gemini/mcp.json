@@ -1,0 +1,4 @@
+{
+  "elevenlabs": { "command": "python3", "args": ["${HOME}/.gemini/config/elevenlabs_mcp_wrapper.py"], "env": { "ELEVENLABS_API_KEY": "${ELEVENLABS_API_KEY}" } },
+  "cloudflare": { "url": "https://mcp.cloudflare.com/mcp" }
+}

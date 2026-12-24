@@ -1,0 +1,75 @@
+{
+  "env": {
+    "PONYTAIL_DEFAULT_MODE": "full",
+    "CLAUDE_CODE_EXPERIMENTAL_CODE_MODE": "1"
+  },
+  "attribution": {
+    "commit": "",
+    "pr": "",
+    "sessionUrl": false
+  },
+  "permissions": {
+    "allow": [
+      "Bash(node dist/cli.js:*)"
+    ],
+    "ask": [
+      "Bash(*submit-expo-feedback*)"
+    ]
+  },
+  "model": "claude-opus-5-5",
+  "skillOverrides": {
+    "brainstorming": "off",
+    "test-driven-development": "off",
+    "writing-plans": "off",
+    "executing-plans": "off",
+    "receiving-code-review": "off",
+    "verification-before-completion": "off",
+    "doc-coauthoring": "off",
+    "deep-research": "off",
+    "canvas-design": "off",
+    "google-workspace": "off",
+    "built-in-browser": "off",
+    "chrome-browser": "off",
+    "computer-use": "off",
+    "android-widget-builder": "off",
+    "iphone-widget-builder": "off",
+    "web-artifacts-builder": "off",
+    "mcp-builder": "off",
+    "skill-creator": "off",
+    "theme-factory": "off",
+    "brand-guidelines": "off",
+    "learn": "off",
+    "import-memory": "off"
+  },
+  "footerLinksRegexes": [],
+  "enabledPlugins": {
+    "ponytail@ponytail": true,
+    "lua-lsp@claude-plugins-official": true,
+    "pyright-lsp@claude-plugins-official": true,
+    "design@synced": false,
+    "cowork-plugin-management@synced": false
+  },
+  "extraKnownMarketplaces": {
+    "ponytail": {
+      "source": {
+        "source": "github",
+        "repo": "DietrichGebert/ponytail"
+      }
+    },
+    "claude-plugins-official": {
+      "source": {
+        "source": "github",
+        "repo": "anthropics/claude-plugins-official"
+      }
+    }
+  },
+  "modelSettings": {
+    "claude-opus-5-5": {
+      "effortLevel": "high"
+    },
+    "claude-haiku-5-5": {
+      "effortLevel": "medium"
+    }
+  },
+  "theme": "custom:noctalia"
+}

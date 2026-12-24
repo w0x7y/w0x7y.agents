@@ -1,0 +1,6 @@
+prefix_rule(pattern=["npx", "skills"], decision="allow")
+prefix_rule(pattern=["npm", "install", "-g", "@nanonets/graft"], decision="allow")
+prefix_rule(pattern=["npm", "rebuild", "--prefix", "/home/idan/.local/lib/node_modules/@nanonets/graft", "--allow-scripts=@nanonets/graft,tree-sitter,tree-sitter-go,tree-sitter-java,tree-sitter-kotlin,tree-sitter-php,tree-sitter-python,@davisvaughan/tree-sitter-r,tree-sitter-swift,tree-sitter-typescript,tree-sitter-cli,tree-sitter-javascript"], decision="allow")
+prefix_rule(pattern=["npm", "rebuild", "-g", "--prefix", "/home/idan/.local", "--allow-scripts=@nanonets/graft,tree-sitter,tree-sitter-go,tree-sitter-java,tree-sitter-kotlin,tree-sitter-php,tree-sitter-python,@davisvaughan/tree-sitter-r,tree-sitter-swift,tree-sitter-typescript,tree-sitter-cli,tree-sitter-javascript"], decision="allow")
+prefix_rule(pattern=["/home/idan/.local/bin/graft", "init", "--agents", "agents", "--verbose"], decision="allow")
+prefix_rule(pattern=["fuser", "-v", "/home/idan/.cache/uv/.lock"], decision="allow")

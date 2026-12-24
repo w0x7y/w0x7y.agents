@@ -1,0 +1,22 @@
+model = "gpt-6.1-sol"
+model_reasoning_effort = "high"
+approvals_reviewer = "user"
+mcp_oauth_credentials_store = "file"
+
+[mcp_servers.supabase]
+url = "https://mcp.supabase.com/mcp?project_ref=zurpazevlvtylnzvagoo&features=docs%2Caccount%2Cdatabase%2Cdebugging%2Cdevelopment%2Cfunctions%2Cbranching"
+
+[mcp_servers.supabase-kinevault]
+url = "https://mcp.supabase.com/mcp?project_ref=kkywpvkckxniriatelta&features=docs%2Caccount%2Cdatabase%2Cdebugging%2Cdevelopment%2Cfunctions%2Cbranching"
+
+[mcp_servers.expo]
+url = "https://mcp.expo.dev/mcp"
+
+[mcp_servers.elevenlabs]
+command = "uvx"
+args = ["elevenlabs-mcp"]
+env = { ELEVENLABS_API_KEY = "${ELEVENLABS_API_KEY}" }
+
+[mcp_servers.patternbook]
+command = "npx"
+args = ["-y", "patternbook-mcp"]

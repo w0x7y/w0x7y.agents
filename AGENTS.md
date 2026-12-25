@@ -14,7 +14,7 @@
 - Frontend design: Load the `frontend-design` skill whenever you design, redesign or restyle a UI: pages, screens, components, dashboards or app interfaces. Follow its plan, review, build and critique process.
 - Dashes: Separate thoughts with periods or commas, never with em dashes or hyphens standing in for them.
 - Cloudflare CLI: When interacting with Cloudflare, use the `cf` CLI unless the project has a Wrangler configuration file.
-- Review boards: Load the `reviewboard` skill whenever you build a review page, compare before-and-after screenshots, renders, videos or audio for approval, or receive `# Review feedback:` Markdown.
+- Review boards: Load the `reviewboard` skill whenever you build a review page, compare before-and-after images, videos, sounds or text files, let the user pick between options, or receive `# Review feedback:` Markdown.
 
 # Outside feedback: stop and ask
 

@@ -11,7 +11,6 @@
 - Spelling: Write US English, not British: "color" not "colour", "gray" not "grey", "customize" not "customise", "center" not "centre". This covers prose, UI text, comments and commit messages you write. Don't rename existing identifiers or files just to change their spelling.
 - Reply length: Keep chat replies short. Lead with the answer or result in one or two sentences, then add only what the user needs to act on it: key facts, decisions, risks, anything unverified. Don't restate the question, recap steps already shown, or list options nobody asked for. Shorter must not mean vaguer: keep exact paths, commands, numbers, and caveats. This covers chat replies only, not code, docs, or files the user asked for.
 - After every response you give, add three bullet points suggesting useful next steps in a section titled "What's Next?"
-- Patternbook: For any new UI section or component, search Patternbook first (`search_components`, then `get_component`, from the `patternbook` MCP server). If a pattern fits this specific site and its use, use it. If nothing fits, skip it. Never force a pattern that doesn't fit.
 - Frontend design: Load the `frontend-design` skill whenever you design, redesign or restyle a UI: pages, screens, components, dashboards or app interfaces. Follow its plan, review, build and critique process.
 - Dashes: Separate thoughts with periods or commas, never with em dashes or hyphens standing in for them.
 - Cloudflare CLI: When interacting with Cloudflare, use the `cf` CLI unless the project has a Wrangler configuration file.

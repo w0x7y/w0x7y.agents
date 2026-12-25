@@ -14,10 +14,6 @@ command = "uvx"
 args = ["elevenlabs-mcp"]
 env = { ELEVENLABS_API_KEY = "${ELEVENLABS_API_KEY}" }
 
-[mcp_servers.patternbook]
-command = "npx"
-args = ["-y", "patternbook-mcp"]
-
 [mcp_servers.github]
 url = "https://api.githubcopilot.com/mcp/"
 http_headers_helper = "/usr/bin/python3 ${HOME}/.claude/helpers/github-mcp-headers.py"

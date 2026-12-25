@@ -2,7 +2,7 @@
 
 my claude code, codex and gemini (antigravity cli) setup in one repo. all three read the same instructions and the same skills, so one edit changes every tool
 
-on a new machine, install `git`, `just`, `python` 3.11 or newer, `gh`, `node`, `uv`, `claude`, `codex` and `agy`. sign in with `gh auth login` first, because the script also clones my private [writing-skills](https://github.com/w0x7y/writing-skills) repo. then, from a normal terminal and not from inside an agent, run:
+on a new machine, install `git`, `just`, `python` 3.11 or newer, `gh`, `node`, `uv`, `claude`, `codex` and `agy`. sign in with `gh auth login` first, because this repo is private and the GitHub MCP server uses it. `just setup` also clones [writing-skills](https://github.com/w0x7y/writing-skills). then, from a normal terminal and not from inside an agent, run:
 
 ```sh
 gh repo clone w0x7y/w0x7y.agents ~/w0x7y.agents

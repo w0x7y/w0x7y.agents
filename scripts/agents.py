@@ -100,6 +100,9 @@ def status():
         bad += 1
         print(f"missing: {WRITING}")
     for tool, servers in missing_servers().items():
+        # Setup lets you skip the API key, so this is not a failure.
+        if servers.pop("elevenlabs", None):
+            print(f"{tool} has no elevenlabs server yet: run `just setup` when you have an API key")
         if servers:
             bad += 1
             print(f"{tool} is missing MCP servers: {', '.join(servers)}")

@@ -1,4 +1,4 @@
-Put `reviewboard.toml` in the review folder to set titles and order, or to let the user pick between options.
+Put `roundtwo.toml` in the review folder to set titles and order, or to let the user pick between options.
 
 ```toml
 title = "HUD"    # same name every round

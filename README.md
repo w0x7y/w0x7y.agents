@@ -44,7 +44,7 @@ claude writes to `claude/settings.json` through the link, so check `git diff` be
 
 codex keeps its own `~/.codex/config.toml`, because it stores keys and trusted folders there. `just setup` only adds what is missing, so to change something that is already there, edit that file too. the same goes for MCP servers in all three tools
 
-skills made by other people keep their own licenses. the MIT notices are in [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt), and the Apache 2.0 skills have a `LICENSE.txt` in their folders
+my own files use the [MIT license](LICENSE). skills made by other people keep their own licenses. the MIT notices are in [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt), and the Apache 2.0 skills have a `LICENSE.txt` in their folders
 
 ~ [anthropics/skills](https://github.com/anthropics/skills), `frontend-design` and everything in `office-skills`, Apache 2.0\
 ~ [mattpocock/skills](https://github.com/mattpocock/skills), `grilling` and `writing-for-agents`, MIT\

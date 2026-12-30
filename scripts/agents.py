@@ -27,9 +27,7 @@ def links():
         GEMINI / "GEMINI.md": ROOT / "AGENTS.md",
         CLAUDE / "settings.json": ROOT / "claude" / "settings.json",
         CLAUDE / "helpers" / "github-mcp-headers.py": ROOT / "claude" / "github-mcp-headers.py",
-        CODEX / "rules" / "default.rules": ROOT / "codex" / "default.rules",
-        GEMINI / "config" / "elevenlabs_mcp_wrapper.py": ROOT / "gemini" / "elevenlabs_mcp_wrapper.py",
-        GEMINI / "config" / "plugins" / "migrated-settings": ROOT / "gemini" / "migrated-settings",
+        GEMINI / "config" / "rules" / "ponytail.md": ROOT / "gemini" / "rules" / "ponytail.md",
     }
     skills = [p.parent for base in (ROOT / "skills", WRITING) for p in sorted(base.glob("*/SKILL.md"))]
     for folder in SKILL_DIRS:
@@ -47,7 +45,8 @@ def links():
 def link():
     if not WRITING.exists():
         subprocess.run(["git", "clone", "-q", WRITING_URL, str(WRITING)], check=True)
-    for folder in SKILL_DIRS:  # drop links to skills that were deleted from the repo
+    # Drop links to files that were deleted from the repo.
+    for folder in [*SKILL_DIRS, CODEX / "rules", GEMINI / "config", GEMINI / "config" / "plugins"]:
         for old in folder.glob("*"):
             if old.is_symlink() and not old.exists() and old.readlink().is_relative_to(ROOT):
                 old.unlink()
@@ -162,12 +161,10 @@ def add_servers():
 def add_plugins():
     commands = [
         ["claude", "plugin", "marketplace", "add", "DietrichGebert/ponytail"],
-        ["claude", "plugin", "marketplace", "add", "anthropics/claude-plugins-official"],
         ["claude", "plugin", "install", "ponytail@ponytail"],
-        ["claude", "plugin", "install", "lua-lsp@claude-plugins-official"],
-        ["claude", "plugin", "install", "pyright-lsp@claude-plugins-official"],
         ["codex", "plugin", "marketplace", "add", "DietrichGebert/ponytail"],
         ["codex", "plugin", "add", "ponytail@ponytail"],
+        ["agy", "plugin", "install", "https://github.com/DietrichGebert/ponytail"],
         # Codex hides what each skill is for by default, which makes it pick skills by name alone.
         ["codex", "features", "disable", "omit_skill_descriptions"],
     ]

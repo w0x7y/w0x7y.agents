@@ -1,4 +1,0 @@
-interface:
-  display_name: "Final Check"
-  short_description: "Review changes, fix defects, and verify the result"
-  default_prompt: "Use $final-check to review all new code, fix confirmed defects and security issues, remove proven dead code, and update tests and docs as needed."

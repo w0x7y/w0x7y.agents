@@ -1,13 +1,4 @@
-model = "gpt-6.1-sol"
-model_reasoning_effort = "high"
-approvals_reviewer = "user"
 mcp_oauth_credentials_store = "file"
-
-[mcp_servers.supabase]
-url = "https://mcp.supabase.com/mcp?project_ref=zurpazevlvtylnzvagoo&features=docs%2Caccount%2Cdatabase%2Cdebugging%2Cdevelopment%2Cfunctions%2Cbranching"
-
-[mcp_servers.supabase-kinevault]
-url = "https://mcp.supabase.com/mcp?project_ref=kkywpvkckxniriatelta&features=docs%2Caccount%2Cdatabase%2Cdebugging%2Cdevelopment%2Cfunctions%2Cbranching"
 
 [mcp_servers.elevenlabs]
 command = "uvx"
